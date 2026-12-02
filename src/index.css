@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #fbfaf6;
+  --surface: #ffffff;
+  --text: #0b1b3f;
+  --muted: #55607a;
+  --accent: #14295c;
+  --green: #84c98b;
+  --gold: #c9a24b;
+  --border: #e8e4d8;
+}
+
+.dark {
+  --bg: #060d1f;
+  --surface: #0d1a36;
+  --text: #f6f4ec;
+  --muted: #a3adc4;
+  --accent: #e3b85c;
+  --green: #8fd9a0;
+  --gold: #e3b85c;
+  --border: #1b2a4d;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--surface) 90%, transparent);
+  border: 1px solid var(--border);
+  box-shadow: 0 1px 2px rgba(11, 27, 63, 0.05), 0 10px 28px rgba(11, 27, 63, 0.08);
+  transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent), var(--green), var(--gold));
+}
+
+.card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1.5px;
+  background: linear-gradient(135deg, var(--accent), var(--green), var(--gold));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.25s;
+  pointer-events: none;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: transparent;
+  box-shadow:
+    -10px 14px 34px color-mix(in srgb, var(--green) 30%, transparent),
+    10px 14px 34px color-mix(in srgb, var(--gold) 30%, transparent);
+}
+
+.card:hover::after {
+  opacity: 1;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', system-ui, sans-serif;
+  margin: 0;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, var(--accent), var(--green), var(--gold));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.blob {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(90px);
+  opacity: 0.35;
+  animation: float 10s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.dark .blob {
+  opacity: 0.25;
+}
+
+@keyframes float {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(30px, -40px) scale(1.1); }
+}
+
+.stat-card {
+  background: linear-gradient(135deg, #14295c, #1f4287);
+  border-color: transparent;
+}
+
+.dark .stat-card {
+  background: linear-gradient(135deg, #12234a, #0d1a36);
+  border-color: var(--border);
+}
+
+.btn-primary {
+  background-color: var(--accent);
+  color: #ffffff;
+}
+
+.dark .btn-primary {
+  color: #060d1f;
+}
+.chip {
+  border: 1px solid var(--border);
+  color: var(--muted);
+  background: transparent;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+.chip:hover {
+  background: color-mix(in srgb, var(--green) 30%, transparent);
+  border-color: var(--green);
+  color: var(--text);
+  transform: translateY(-2px);
+}
