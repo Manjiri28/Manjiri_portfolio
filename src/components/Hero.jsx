@@ -1,4 +1,7 @@
 import { motion } from 'framer-motion'
+import Typewriter from './Typewriter'
+
+const words = ['web applications', 'IoT dashboards', 'repair workflows', 'AI features']
 
 function Hero() {
   return (
@@ -25,7 +28,9 @@ function Hero() {
   Give me a problem, and I'll find a way to <span className="gradient-text">solve it.</span>
 </h1>
 
-<p className="mt-4 text-lg max-w-xl" style={{ color: 'var(--muted)' }}>
+         
+
+          <p className="mt-4 text-lg max-w-xl" style={{ color: 'var(--muted)' }}>
   I'm a Software Engineer who enjoys turning ideas and challenges into
   working solutions. From web applications and IoT systems to exploring
   Python, Generative AI and RAG, I love experimenting with technology

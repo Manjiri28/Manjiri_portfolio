@@ -1,7 +1,8 @@
 import { Stagger, StaggerItem } from './Stagger'
+import CountUp from './CountUp'
 
 const stats = [
-  { value: '3+', label: 'Years of experience' },
+  { to: 3, suffix: '+', label: 'Years of experience' },
   { value: 'Web · IoT · AI', label: 'Areas of development' },
   { value: 'MCA', label: 'A+ Grade, Savitribai Phule Pune University' },
 ]
@@ -50,7 +51,9 @@ function About() {
                 <div className="card stat-card rounded-2xl p-5 flex items-center gap-4">
                 <span className="text-3xl">{s.icon}</span>
                 <div>
-                  <p className="text-3xl font-bold" style={{ color: 'var(--gold)' }}>{s.value}</p>
+                                   <p className="text-3xl font-bold" style={{ color: 'var(--gold)' }}>
+                    {s.to ? <CountUp to={s.to} suffix={s.suffix} /> : s.value}
+                  </p>
                   <p className="text-sm mt-1" style={{ color: 'rgba(255,255,255,0.8)' }}>{s.label}</p>
                              </div>
               </div>
