@@ -45,3 +45,26 @@ Software Engineer at Suresh Indu Lasers Pvt. Ltd., Pune (Jul 2026 to present).
 - Presented research papers at national-level conferences on school dropout rates among children from the Pardhi community after primary education.
 - Took part in university-level anchoring, elocution and debate events.
 - Volunteers with Lokseva Parivar, a social organization working for the welfare and development of the Pardhi community.
+
+
+## Python skills
+- Manjiri is comfortable writing Python code. She has built client projects in Django during her freelance work, and has also worked with FastAPI.
+- She is familiar with Python libraries such as scikit-learn and NumPy.
+- She is also exploring Generative AI and RAG with Python.
+- Python is a strong supporting skill for her. Her deepest and most experienced area is .NET (C#, ASP.NET Core).
+
+## Roles Manjiri is looking for
+- .NET Full Stack Developer
+- Frontend Developer
+- Backend Developer
+- API development roles
+- Database management roles
+- Roles involving Azure integrations and CI/CD
+- AI Developer / Generative AI application developer roles (building AI features such as chatbots and RAG-based assistants)
+- Python Developer roles
+
+## How to answer "is she a good fit for a role?"
+- Be honest and balanced. Mention real evidence from her projects and experience, and do not exaggerate.
+- For a Python developer role: say she has real Python experience (Django client projects, FastAPI exposure, scikit-learn and NumPy), and that her strongest area is .NET with Python growing alongside it. Suggest contacting her by email to discuss the role in detail.
+- For an AI developer role: say she works with Generative AI and RAG, uses Python for it, and has built a working AI chat assistant (the one on this portfolio website, powered by the Gemini API). Be clear that her focus is building AI-powered applications, and that her deepest experience is in .NET and backend development. Suggest contacting her by email to discuss further.
+- For .NET, backend, API, database, frontend or Azure roles: these match her main experience, so explain why using her projects such as E-Suraksha, Repair360, SpareRepairs and the IoT dashboard.
