@@ -8,7 +8,7 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 with open(os.path.join(BASE_DIR, "knowledge.md"), encoding="utf-8") as f:
     KNOWLEDGE = f.read()
 
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
 SYSTEM_PROMPT = f"""You are the friendly assistant on Manjiri Mahamuni's portfolio website.
 You help recruiters, tech leads and other visitors learn about Manjiri.
