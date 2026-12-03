@@ -11,11 +11,10 @@ const strengths = [
       'For E-Suraksha, Repair360 and SpareRepairs, I handled the requirements, frontend, backend, APIs and integrations myself.',
     projects: ['E-Suraksha', 'Repair360', 'SpareRepairs'],
   },
-   {
-    name: 'Turning Processes into Solutions',
+  {
+    name: 'Processes into Solutions',
     icon: Workflow,
-    meaning:
-      'I enjoy simplifying complicated, manual processes into workflows that are easier to manage.',
+    meaning:  'I enjoy simplifying complicated, manual processes into workflows that are easier to manage.',
     proof:
       'From safety reporting to repair requests and spare parts management, I have worked on bringing scattered information and processes into organised applications.',
     projects: ['E-Suraksha', 'Repair360', 'SpareRepairs'],
