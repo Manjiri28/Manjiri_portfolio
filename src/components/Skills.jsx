@@ -99,16 +99,16 @@ function Skills() {
           learned along the way.
         </p>
 
-        <Stagger className="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <Stagger className="mt-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {groups.map((group) => {
             const Icon = group.icon
 
             return (
               <StaggerItem key={group.title} className="h-full">
-                <div className="card rounded-2xl p-5 h-full transition-all duration-300 hover:-translate-y-1">
+                <div className="card rounded-2xl p-4 h-full transition-all duration-300 hover:-translate-y-1">
                   <div className="flex items-center gap-3">
                     <div
-                      className="flex items-center justify-center w-10 h-10 rounded-xl"
+                      className="flex items-center justify-center w-9 h-9 rounded-xl"
                       style={{
                         background: 'var(--bg)',
                         color: 'var(--accent)',
@@ -123,7 +123,7 @@ function Skills() {
                   </div>
 
                   <div
-                    className="my-4 h-px w-full"
+                   className="my-3 h-px w-full"
                     style={{ background: 'var(--border)' }}
                   />
 
@@ -131,7 +131,7 @@ function Skills() {
                     {group.items.map((item) => (
                       <span
                         key={item}
-                        className="chip text-xs font-medium px-3 py-1.5 rounded-full cursor-default transition-colors duration-200"
+                        className="chip text-xs font-medium px-2.5 py-1 rounded-full cursor-default transition-colors duration-200"
                       >
                         {item}
                       </span>

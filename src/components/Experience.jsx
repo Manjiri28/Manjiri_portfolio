@@ -58,18 +58,18 @@ function Experience() {
           Every role has been a new chapter.
         </h2>
 
-        <Stagger className="mt-12 border-l-2 border-[var(--green)] pl-8 space-y-8">
+        <Stagger className="mt-12 border-l-2 border-[var(--green)] pl-8 space-y-4">
           {jobs.map((job) => (
             <StaggerItem key={job.role + job.period} className="relative">
               <span
-                className="absolute -left-[41px] top-7 w-4 h-4 rounded-full border-4"
+                className="absolute -left-[41px] top-5 w-4 h-4 rounded-full border-4"
                 style={{
                   backgroundColor: 'var(--gold)',
                   borderColor: 'var(--bg)',
                 }}
               />
 
-              <div className="card rounded-2xl p-6">
+              <div className="card rounded-2xl p-4 md:px-6 md:py-4">
                 <p
                   className="inline-block text-xs font-semibold px-3 py-1 rounded-full"
                   style={{
@@ -80,16 +80,12 @@ function Experience() {
                   {job.period}
                 </p>
 
-                <h3 className="text-xl font-bold mt-3">{job.role}</h3>
+                <h3 className="text-lg font-bold mt-2">{job.role}</h3>
 
                 <p className="font-medium" style={{ color: 'var(--muted)' }}>
                   {job.company}
                 </p>
-
-                <ul
-                  className="mt-3 space-y-3 list-disc pl-5"
-                  style={{ color: 'var(--muted)' }}
-                >
+                  <ul className="mt-2 space-y-1 text-sm list-disc pl-5" style={{ color: 'var(--muted)' }}>
                   {job.points.map((p) => (
                     <li key={p}>{p}</li>
                   ))}
