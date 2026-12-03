@@ -22,12 +22,7 @@ function ProjectModal({ project, onClose }) {
       onClick={onClose}
     >
       <motion.div
-                className="rounded-2xl p-6 md:p-8 w-full max-w-2xl max-h-[85vh] overflow-y-auto border"
-        style={{
-          backgroundColor: 'var(--surface)',
-          borderColor: 'var(--border)',
-          boxShadow: '0 24px 60px rgba(0, 0, 0, 0.35)',
-        }}
+               className="modal-panel rounded-2xl p-6 md:p-8 w-full max-w-2xl max-h-[85vh] overflow-y-auto"
         initial={{ opacity: 0, y: 30, scale: 0.96 }}
         animate={{ opacity: 1, y: 0, scale: 1 }}
         exit={{ opacity: 0, y: 30, scale: 0.96 }}
