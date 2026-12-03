@@ -18,7 +18,14 @@ function ChatWidget() {
   const [messages, setMessages] = useState([welcome])
   const [input, setInput] = useState('')
   const [loading, setLoading] = useState(false)
-  const endRef = useRef(null)
+   const endRef = useRef(null)
+
+  const closeChat = () => {
+    setOpen(false)
+    setMessages([welcome])
+    setInput('')
+    setLoading(false)
+  }
 
   useEffect(() => {
     endRef.current?.scrollIntoView({ behavior: 'smooth' })
@@ -80,7 +87,7 @@ function ChatWidget() {
                 <p className="text-xs" style={{ color: 'var(--gold)' }}>AI assistant</p>
               </div>
               <button
-                onClick={() => setOpen(false)}
+                               onClick={closeChat}
                 aria-label="Close chat"
                 className="w-8 h-8 rounded-full text-white cursor-pointer"
                 style={{ backgroundColor: 'rgba(255,255,255,0.15)' }}
@@ -175,7 +182,7 @@ function ChatWidget() {
       </AnimatePresence>
 
               <button
-        onClick={() => setOpen(!open)}
+               onClick={() => (open ? closeChat() : setOpen(true))}
         aria-label="Ask AI assistant"
         className="robot-btn group fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full flex items-center justify-center cursor-pointer"
       >
