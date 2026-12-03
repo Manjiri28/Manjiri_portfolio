@@ -83,7 +83,7 @@ class handler(BaseHTTPRequestHandler):
             reply = data["candidates"][0]["content"]["parts"][0]["text"].strip()
             self._send(200, {"reply": reply})
 
-               except urllib.error.HTTPError as e:
+        except urllib.error.HTTPError as e:
             detail = e.read().decode("utf-8", errors="ignore")[:400]
             print("GEMINI HTTP ERROR:", e.code, detail)
             self._send(502, {"reply": FALLBACK})
