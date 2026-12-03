@@ -207,3 +207,32 @@ section[id] {
   0%, 100% { opacity: 1; transform: scale(1); }
   50% { opacity: 0.5; transform: scale(1.5); }
 }
+
+@property --orbit-angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: true;
+}
+
+.orbit-ring {
+  animation: orbit-angle 60s linear infinite;
+  transform: rotate(var(--orbit-angle));
+}
+
+.orbit-ring.paused {
+  animation-play-state: paused;
+}
+
+.orbit-bubble {
+  transform: rotate(calc(var(--orbit-angle) * -1));
+}
+
+@keyframes orbit-angle {
+  to { --orbit-angle: 360deg; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit-ring {
+    animation: none;
+  }
+}
