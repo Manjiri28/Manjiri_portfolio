@@ -236,3 +236,9 @@ section[id] {
     animation: none;
   }
 }
+@media (max-width: 767px) {
+  section[id] {
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+  }
+}
