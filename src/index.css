@@ -162,3 +162,48 @@ section[id] {
   transform: scale(1.05);
   box-shadow: 0 6px 16px color-mix(in srgb, var(--green) 35%, transparent);
 }
+
+.robot-btn {
+  background: linear-gradient(135deg, #14295c, #1f4287);
+  border: 2px solid var(--gold);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.robot-btn:hover {
+  transform: scale(1.08);
+  box-shadow:
+    0 0 0 5px color-mix(in srgb, var(--gold) 25%, transparent),
+    0 10px 24px rgba(11, 27, 63, 0.35);
+}
+
+.robot-head {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  transition: transform 0.3s ease;
+}
+
+.robot-btn:hover .robot-head {
+  transform: rotate(-7deg);
+}
+
+.robot-eye {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: robot-blink 2s infinite;
+}
+
+.robot-antenna {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: robot-pulse 2s ease-in-out infinite;
+}
+
+@keyframes robot-blink {
+  0%, 92%, 100% { transform: scaleY(1); }
+  96% { transform: scaleY(0.1); }
+}
+
+@keyframes robot-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(1.5); }
+}

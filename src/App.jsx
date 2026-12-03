@@ -7,6 +7,7 @@ import Skills from './components/Skills'
 import Contact from './components/Contact'
 import Reveal from './components/Reveal'
 import BackToTop from './components/BackToTop'
+import ChatWidget from './components/ChatWidget'
 
 function App() {
   return (
@@ -19,8 +20,9 @@ function App() {
         <Reveal><Projects /></Reveal>
         <Reveal><Skills /></Reveal>
         <Reveal><Contact /></Reveal>
-            </main>
-      <BackToTop />
+        </main>
+            <BackToTop />
+      <ChatWidget />
     </>
   )
 }
