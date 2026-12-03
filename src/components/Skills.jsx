@@ -78,7 +78,7 @@ const groups = [
 
 function Skills() {
   return (
-    <section id="skills" className="py-16">
+    <section id="skills" className="py-12">
       <div className="max-w-6xl mx-auto px-6">
         <p
           className="text-sm font-semibold uppercase tracking-widest"

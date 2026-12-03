@@ -133,3 +133,7 @@ body {
   color: var(--text);
   transform: translateY(-2px);
 }
+
+section[id] {
+  scroll-margin-top: 32px;
+}

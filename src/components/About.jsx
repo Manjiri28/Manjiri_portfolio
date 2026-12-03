@@ -8,7 +8,7 @@ const stats = [
 
 function About() {
   return (
-    <section id="about" className="py-16">
+    <section id="about" className="py-12">
       <div className="max-w-6xl mx-auto px-6">
         <p className="text-sm font-semibold uppercase tracking-widest" style={{ color: 'var(--accent)' }}>
           About me

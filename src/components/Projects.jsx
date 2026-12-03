@@ -43,7 +43,7 @@ const projects = [
 
 function Projects() {
   return (
-    <section id="projects" className="py-16">
+    <section id="projects" className="py-12">
       <div className="max-w-6xl mx-auto px-6">
         <p
           className="text-sm font-semibold uppercase tracking-widest"

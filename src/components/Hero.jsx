@@ -2,7 +2,7 @@ import { motion } from 'framer-motion'
 
 function Hero() {
   return (
-    <section className="relative overflow-hidden min-h-screen flex items-center pt-16">
+       <section className="relative overflow-hidden md:min-h-screen flex items-center pt-28 pb-12 md:pt-16 md:pb-0">
       <div className="blob w-72 h-72 -top-10 -left-10" style={{ backgroundColor: 'var(--green)' }} />
       <div className="blob w-80 h-80 bottom-0 right-0" style={{ backgroundColor: 'var(--gold)', animationDelay: '3s' }} />
       <div className="blob w-64 h-64 top-1/2 left-1/2" style={{ backgroundColor: 'var(--accent)', animationDelay: '6s' }} />

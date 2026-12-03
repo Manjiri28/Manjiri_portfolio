@@ -45,7 +45,7 @@ const jobs = [
 
 function Experience() {
   return (
-    <section id="experience" className="py-16">
+    <section id="experience" className="py-12">
       <div className="max-w-4xl mx-auto px-6">
         <p
           className="text-sm font-semibold uppercase tracking-widest"
