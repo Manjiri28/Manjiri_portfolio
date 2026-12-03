@@ -81,8 +81,16 @@ class handler(BaseHTTPRequestHandler):
             reply = data["candidates"][0]["content"]["parts"][0]["text"].strip()
             self._send(200, {"reply": reply})
 
-        except Exception:
+               except urllib.error.HTTPError as e:
+            detail = e.read().decode("utf-8", errors="ignore")[:400]
+            print("GEMINI HTTP ERROR:", e.code, detail)
             self._send(
                 502,
-                {"reply": "Sorry, I couldn't answer that right now. Please email Manjiri at manjiri.mahamunee4328@gmail.com."},
+                {"reply": "Sorry, I couldn't answer that right now. Please email Manjiri at manjiri.mahamunee4328@gmail.com.", "debug": f"{e.code}: {detail}"},
+            )
+        except Exception as e:
+            print("CHAT ERROR:", repr(e))
+            self._send(
+                502,
+                {"reply": "Sorry, I couldn't answer that right now. Please email Manjiri at manjiri.mahamunee4328@gmail.com.", "debug": repr(e)[:300]},
             )
