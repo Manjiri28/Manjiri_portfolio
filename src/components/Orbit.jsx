@@ -60,7 +60,7 @@ const points = strengths.map((_, i) => {
 
 function Orbit() {
   const [active, setActive] = useState(0)
-  const [paused, setPaused] = useState(false)
+
   const current = strengths[active]
 
   return (
@@ -72,13 +72,11 @@ function Orbit() {
         <h2 className="mt-2 text-3xl md:text-4xl font-bold">What I build matters, but how I approach it matters too.</h2>
 
         <div className="mt-8 grid md:grid-cols-2 gap-8 items-center">
-          <div
-            className="relative mx-auto"
+        <div
+            className="orbit-wrap relative mx-auto"
             style={{ width: 'min(86vw, 64vh, 460px)', aspectRatio: '1 / 1' }}
-            onMouseEnter={() => setPaused(true)}
-            onMouseLeave={() => setPaused(false)}
           >
-            <div className={`orbit-ring absolute inset-0 ${paused ? 'paused' : ''}`}>
+            <div className="orbit-ring absolute inset-0">
               <svg viewBox="0 0 100 100" className="absolute inset-0 w-full h-full" aria-hidden="true">
                 <defs>
                   <linearGradient id="orbitLine" x1="0" y1="0" x2="1" y2="1">

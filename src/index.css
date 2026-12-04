@@ -275,3 +275,8 @@ section[id] {
 .modal-panel li::marker {
   color: var(--green);
 }
+@media (hover: hover) and (pointer: fine) {
+  .orbit-wrap:hover .orbit-ring {
+    animation-play-state: paused;
+  }
+}
