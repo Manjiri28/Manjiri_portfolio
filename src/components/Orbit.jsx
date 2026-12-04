@@ -126,10 +126,10 @@ function Orbit() {
                             : '0 4px 12px rgba(11, 27, 63, 0.08)',
                         }}
                       >
-                        <Icon className="w-[42%] h-[42%]" strokeWidth={1.8} />
+                        <Icon className="w-[30%] h-[30%] sm:w-[42%] sm:h-[42%]" strokeWidth={1.8} />
                         <span
-                          className="hidden sm:block mt-0.5 font-semibold leading-tight text-center px-1"
-                          style={{ fontSize: 'clamp(8px, 1.5vh, 11px)' }}
+                          className="block mt-0.5 font-semibold leading-[1.05] text-center px-0.5"
+                          style={{ fontSize: 'clamp(7px, 2.1vw, 11px)' }}
                         >
                           {s.name}
                         </span>
